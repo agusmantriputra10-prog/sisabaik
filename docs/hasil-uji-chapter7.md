@@ -87,3 +87,13 @@ Hasil:
 Kesimpulan: Data tetap tersimpan setelah server restart.
 
 Status: PASS.
+
+## 8. Refleksi Pengujian
+
+Selama proses pengembangan dan pengujian, ditemukan beberapa kendala:
+
+1. Pengujian API sempat mengalami kegagalan koneksi (fetch failed) karena server sedang melakukan restart otomatis setelah perubahan kode.
+2. Pengujian ulang dilakukan setelah server berjalan stabil dan seluruh skenario pengujian berhasil.
+3. Pengujian konkurensi memastikan bahwa dua permintaan pesanan secara bersamaan tidak menyebabkan pengambilan stok ganda.
+
+Kesimpulan: Kendala berhasil ditangani dan pengujian ulang menunjukkan hasil sesuai yang diharapkan.
