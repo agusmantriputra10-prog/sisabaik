@@ -72,7 +72,7 @@ PASS: satu berhasil, satu ditolak; stok akhir 0.
 
 Berdasarkan pengujian yang telah dilakukan, endpoint API, validasi input, transaksi database, dan pengendalian konkurensi berjalan sesuai hasil yang diharapkan.
 
-Pengujian persistensi setelah restart server perlu dicatat secara terpisah setelah diverifikasi.
+
 ## 7. Pengujian Persistensi Setelah Restart
 
 Pengujian dilakukan dengan menghentikan server dan menjalankannya kembali.
