@@ -11,7 +11,7 @@
 ## 2. Hasil Pengujian API
 
 | No. | Skenario Pengujian | Hasil | Status |
-|---|---|---|---|
+| :-- | :-- | :-- | :-- |
 | 1 | GET /api/health | HTTP 200 | PASS |
 | 2 | Page tidak valid | HTTP 400 | PASS |
 | 3 | Limit melebihi batas | HTTP 400 | PASS |
@@ -25,13 +25,23 @@
 | 11 | Pencarian penawaran | HTTP 200 | PASS |
 | 12 | Filter gabungan | HTTP 200 | PASS |
 | 13 | Halaman di luar hasil | HTTP 200 | PASS |
-| 14 | Percobaan SQL injection pada pencarian | HTTP 200 | PASS |
-| 15 | DELETE tanpa riwayat pesanan | HTTP 204 | PASS |
+| 14 | Percobaan SQL Injection | HTTP 200 | PASS |
+| 15 | DELETE penawaran tanpa riwayat | HTTP 204 | PASS |
 | 16 | GET setelah DELETE | HTTP 404 | PASS |
-| 17 | Pesanan lintas penyedia | HTTP 409 | PASS |
-| 18 | Pesanan dengan stok tidak cukup | HTTP 409 | PASS |
-| 19 | Pesanan valid | HTTP 201 | PASS |
-| 20 | DELETE penawaran dengan riwayat pesanan | HTTP 409 | PASS |
+| 17 | POST penawaran untuk pengujian pesanan | HTTP 201 | PASS |
+| 18 | POST penawaran untuk pengujian pesanan | HTTP 201 | PASS |
+| 19 | GET daftar pesanan | HTTP 200 | PASS |
+| 20 | Pesanan lintas penyedia | HTTP 409 | PASS |
+| 21 | Pesanan dengan stok tidak cukup | HTTP 409 | PASS |
+| 22 | GET daftar pesanan | HTTP 200 | PASS |
+| 23 | GET detail penawaran | HTTP 200 | PASS |
+| 24 | POST pesanan valid | HTTP 201 | PASS |
+| 25 | GET daftar pesanan | HTTP 200 | PASS |
+| 26 | DELETE penawaran dengan riwayat pesanan | HTTP 409 | PASS |
+| 27 | GET penawaran setelah penolakan DELETE | HTTP 200 | PASS |
+| 28 | PUT penawaran | HTTP 200 | PASS |
+| 29 | GET detail pesanan | HTTP 200 | PASS |
+| 30 | DELETE penawaran tanpa riwayat | HTTP 204 | PASS |
 
 ## 3. Pengujian Keamanan dan Validasi
 
